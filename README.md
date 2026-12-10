@@ -12,7 +12,7 @@ Each exercise includes the DWG file, a PDF, and a preview image.
 | # | Exercise | Video | Files |
 |---|----------|-------|-------|
 | 01 | 2D outline with a 144° angle | [[Watch](https://youtu.be/W6Fhc_3dSWk)] | [Download](Exercise-01) |
-| 02 | Fillet, circle & hexagon | [Watch](VIDEO_LINK) | [Download](Exercise-02) |
+| 02 | Fillet, circle & hexagon | [Watch]([VIDEO_LINK](https://youtu.be/ITok-EE0zdE)) | [Download](Exercise-02) |
 | 03 | Offset, holes & center lines | [Watch](VIDEO_LINK) | [Download](Exercise-03) |
 | 04 | Concentric circles & tangent lines | [Watch](VIDEO_LINK) | [Download](Exercise-04) |
 | 05 | Tangent arcs & curved slots | [Watch](VIDEO_LINK) | [Download](Exercise-05) |
